@@ -145,3 +145,45 @@ One more note: Almost all commands of CustomSpawners can be used from console.
 **setangry [id] <true or false>** - Set whether zombie pigmen, iron golems, or wolves will be angry. _customspawners.entities.setangry_ 
 
 **setsitting [id] <true or false>** - Set whether dogs and cats will be siiting. _customspawners.entities.setsitting_ 
+
+**setcattype [id] <cat type>** - Set the breed of cat to spawn such as "red", "black", "siamese", or "none". _customspawners.entities.setcattype_
+
+**setslimesize [id] <slime size>** - Set the size of slimes to spawn (1-256). Note they get REALLY BIG, REALLY QUICK! _customspawners.entities.setslimesize_
+
+**setcolor [id] <color>** - Set the color of sheep. _customspawners.entities.setcolor_
+
+**setpassive [id] <true or false>** - Set whether hostile spawned mobs will not attack unless provoked. _customspawners.entities.setpassive_
+
+**setusingblacklist [id] <true or false>** - Whether or not to use damage blacklisting (list of things to not take damage from). _customspawners.entities.blacklist_
+
+**setblacklist [id] <damage cause>** - Set the blacklist to contain the item you specify. Can be any damage cause like "fire", "contact", "entity_attack", "item", or "spawner_fire_ticks". _customspawners.entities.blacklist_
+
+**addblacklist [id] <damage cause>** - Add a cause to the damage blacklist. _customspawners.entities.blacklist_
+
+**clearblacklist [id]** - Clear the damage blacklist. _customspawners.entities.blacklist_ 
+
+**setusingwhitelist [id] <true or false>** - Whether or not to use damage whitelisting (list of things to take damage from). _customspawners.entities.whitelist_
+
+**setwhitelist [id] <damage cause>** - Set the whitelist to contain the item you specify. Can be any damage cause like "fire", "contact", "entity_attack", "item", or "spawner_fire_ticks". _customspawners.entities.whitelist_
+
+**addwhitelist [id] <damage cause>** - Add a cause to the damage whitelist. _customspawners.entities.whitelist_
+
+**clearwhitelist [id]** - Clear the damage whitelist. _customspawners.entities.whitelist_ 
+
+**setitemlist [id] <item ID:item damage>** - Set the item list. The item list is the items that can/cannot inflict damage to an entity depending if "item" is added to the blacklist or whitelist. _customspawners.entities.itemlist_
+
+**additemlist [id] <item ID:item damage>** - Add an item to the item list. _customspawners.entities.itemlist_
+
+**clearitemlist [id]** - Clear the item list. _customspawners.entities.itemlist_
+
+**usecustomdamage [id] <true or false>** - Whether or not to use custom damage values. _customspawners.entities.damage_
+
+**setdamage [id] <amount>** - Set how much damage an entity will do. Each point in <amount> is one-half heart. _customspawners.entities.damage_
+
+**setusingdrops [id] <true or false>** - Set whether or not to use custom drops. _customspawners.entities.drops_
+
+**setdrops [id] <item ID:item damage>** - Set the item to drop on death. "hand" or "holding" can also be used to set them to drop the item you are holding when you enter the command. _customspawners.entities.drops_
+
+**adddrop [id] <item ID:item damage>** - Add an item to drop on death. "hand" or "holding" can also be used to set them to drop the item you are holding when you enter the command. _customspawners.entities.drops_
+
+**cleardrops [id]** - Clear the drops. _customspawners.entities.drops_
