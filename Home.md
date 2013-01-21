@@ -1,0 +1,7 @@
+![Banner](http://dev.bukkit.org/media/images/47/552/CustomSpawners_Banner.jpg)
+
+Welcome to the CustomSpawners wiki!
+
+# Contents
+***
+## [Commands and Permissions](https://github.com/thebiologist13/CustomSpawners/wiki/Commands-and-Permissions) 
