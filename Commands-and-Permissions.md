@@ -221,3 +221,16 @@ One more note: Almost all commands of CustomSpawners can be used from console.
 **setwither [id] <true or false>** - Set whether a skeleton will be a wither skeleton or not. _customspawners.entities.setwither_
 
 **setvillager [id] <true or false>** - Set whether a zombie will be a zombie villager or not. _customspawners.entities.setvillager_
+
+# Additional Permissions
+***
+
+_customspawners.*_ - Grants a user or group **ALL** CustomSpawners permissions.
+
+_customspawners.spawners.limitoverride_ - Allows a user or group to override the spawner limits in config.
+
+_customspawners.spawners.listnear.hidden_ - Allows a user or group to see hidden spawners when listing nearby ones.
+
+_customspawners.spawners.listall.hidden_ - Allows a user or group to see hidden spawners when listing all spawners.
+
+_customspawners.spawners.info.hidden_ - Allows a user or group to see info on hidden spawners.
