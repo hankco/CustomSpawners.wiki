@@ -187,3 +187,37 @@ One more note: Almost all commands of CustomSpawners can be used from console.
 **adddrop [id] <item ID:item damage>** - Add an item to drop on death. "hand" or "holding" can also be used to set them to drop the item you are holding when you enter the command. _customspawners.entities.drops_
 
 **cleardrops [id]** - Clear the drops. _customspawners.entities.drops_
+
+**setfuselength [id] <fuse ticks>** - Set the length of the fuse in ticks on TNT entities. _customspawners.entities.setfuseticks_
+
+**setincendiary [id] <true or false>** - Set whether explosives will set the ground on fire too (like ghast fireballs would). _customspawners.entities.setincendiary_
+
+**setyield [id] <yield>** - Set how powerful explosions will be. The yield in the explosive radius. _customspawners.entities.setyield_
+
+**setitemtype [id] <item ID:item damage>** - Set the type of item "dropped_item" entities will be. _customspawners.entities.setitemtype_
+
+**setpotiontype [id] <potion effect type> <level> <duration>** - Set the type of potion "splash_potion" entities will be. _customspawners.entities.setpotiontype_
+
+**setexp [id] <value>** - Set how much experience points entities will drop on death. _customspawners.entities.setexp_
+
+**setinvulnerable [id] <true or false>** - Set whether the entity will be completely immune to damage. Note that if you make a vanilla spawner spawn invulnerable entities, they cannot be removed with CustomSpawners. _customspawners.entities.setinvulnerable_
+
+**setinventory [id] <item ID:item damage>** - Set the inventory of an entity. All inventory commands can also use "hand" or "holding" in place of the item ID. Items in the mob's inventory drop by default on death unless drops are specified. _customspawners.entities.inventory_
+
+**addinventory [id] <item ID:item damage** - Add an item to the inventory of an entity. _customspawners.entities.inventory_
+
+**clearinventory [id]** - Clear a entity's inventory. _customspawners.entities.inventory_
+
+**sethand [id] <item ID:item damage** - Set the item a mob will have in hand. _customspawners.entities.inventory_
+
+**sethelmet [id] <item ID:item damage>** - Set the item a mob will have on its head. _customspawners.entities.inventory_
+
+**setchest [id] <item ID:item damage>** - Set the item a mob will have as a chest piece. _customspawners.entities.inventory_
+
+**setpants [id] <item ID:item damage>** - Set the item a mob will have as pants. _customspawners.entities.inventory_
+
+**setboots [id] <item ID:item damage>** - Set the item a mob will have as boots. _customspawners.entities.inventory_
+
+**setwither [id] <true or false>** - Set whether a skeleton will be a wither skeleton or not. _customspawners.entities.setwither_
+
+**setvillager [id] <true or false>** - Set whether a zombie will be a zombie villager or not. _customspawners.entities.setvillager_
