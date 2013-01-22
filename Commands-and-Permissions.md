@@ -204,11 +204,11 @@ One more note: Almost all commands of CustomSpawners can be used from console.
 
 **setinventory [id] <item ID:item damage>** - Set the inventory of an entity. All inventory commands can also use "hand" or "holding" in place of the item ID. Items in the mob's inventory drop by default on death unless drops are specified. _customspawners.entities.inventory_
 
-**addinventory [id] <item ID:item damage** - Add an item to the inventory of an entity. _customspawners.entities.inventory_
+**addinventory [id] <item ID:item damage>** - Add an item to the inventory of an entity. _customspawners.entities.inventory_
 
 **clearinventory [id]** - Clear a entity's inventory. _customspawners.entities.inventory_
 
-**sethand [id] <item ID:item damage** - Set the item a mob will have in hand. _customspawners.entities.inventory_
+**sethand [id] <item ID:item damage>** - Set the item a mob will have in hand. _customspawners.entities.inventory_
 
 **sethelmet [id] <item ID:item damage>** - Set the item a mob will have on its head. _customspawners.entities.inventory_
 
