@@ -48,10 +48,14 @@ These values are the limits on properties for those without the override permiss
 
 **deactivateOnBreak** - If set to true, spawners will be automatically deactivated when their block is broken, similar to a normal mob spawner.
 
+***
+
 # Properties Under Mobs
 These properties are related to mobs themselves.
 
 **blacklist** - This is a list of mobs that cannot be used on the server. This is useful if you don't want users tearing stuff up with Withers and EnderDragons!
+
+***
 
 # Properties Under Spawners
 These properties are related to players.
@@ -61,6 +65,8 @@ These properties are related to players.
 **maxNear** - Maximum distance a player can be from a spawner to be listed when "/css listnear" is entered as a command.
 
 **selectionId** - The item to use as a wand for selecting spawn areas. The default is 269, a wooden shovel.
+
+***
 
 # Properties Under Data
 These properties are related to CustomSpawners' saving and loading.
