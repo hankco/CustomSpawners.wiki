@@ -53,7 +53,7 @@ These values are the limits on properties for those without the override permiss
 # Properties Under Mobs
 These properties are related to mobs themselves.
 
-**blacklist** - This is a list of mobs that cannot be used on the server. This is useful if you don't want users tearing stuff up with Withers and EnderDragons!
+**blacklist** - This is a list of mobs that cannot be used on the server. This is useful if you don't want users tearing stuff up with Withers and EnderDragons! **NOTE: By default, some mobs are disabled, such as giants, ender_dragons, ender_crystals, withers, ghasts, and blazes. If you want you users to have access to them, remove them from the list.**
 
 ***
 
