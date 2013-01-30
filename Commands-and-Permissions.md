@@ -7,8 +7,7 @@ Key for Usage Below:
 
 One more note: Almost all commands of CustomSpawners can be used from console. 
 
-# Commands of /customspawners
-***
+## Commands of /customspawners
 
 /customspawners commands apply to the plugin itself or have help information. Aliases for this command are **/cs**, and **/csplugin**. The base permission for this command is _customspawners.customspawners_.  
   
@@ -20,8 +19,7 @@ One more note: Almost all commands of CustomSpawners can be used from console.
 
 **export** - Exports all the created spawners to the world folder. This is useful if you are creating an adventure map and you want users to be able to load the spawners you made into the world. _customspawners.io_
 
-# Commands of /spawners
-***
+## Commands of /spawners
 
 /spawners commands apply to spawners . Aliases for the command are **/css**, and **/csspawners**. The base permission for this command is _customspawners.spawners_.
 
@@ -91,12 +89,23 @@ One more note: Almost all commands of CustomSpawners can be used from console.
 
 **pos2** - Set spawn area selection point two to where you are standing. _customspawners.spawners.pos_
 
-**clone < id >** - Create a new spawner out of the block you are looking at with the same properties as the spawner you specify for < id >.
+**clone < id >** - Create a new spawner out of the block you are looking at with the same properties as the spawner you specify for < id >. _customspawners.spawners.clone_
 
-**wand** - Toggle whether to use the spawn area selection wand or not. If enabled, blocks will not break when left-clicking with the selection tool.
+**wand** - Toggle whether to use the spawn area selection wand or not. If enabled, blocks will not break when left-clicking with the selection tool. _customspawners.spawners.wand_
 
-# Commands of /entities
-***
+**setspawntimes [id] < time,time,time,... >** - Set specific spawn times of a spawner. Spawn times are exact times during a Minecraft day to spawn mobs at. For example, adding "0" as a spawn time will spawn mobs at dawn, regardless if the spawner is active or not. _customspawners.spawners.spawntime_
+
+**addspawntimes [id] < time,time,time,... >** - Add a spawn time. _customspawners.spawners.spawntime_
+
+**clearspawntimes [id]** - Clears the spawn times. _customspawners.spawners.spawntime_
+
+**addmodifier [id] < property >=< expression >** - Add a modifier to the spawner. See [the modifiers page](https://github.com/thebiologist13/CustomSpawners/wiki/Modifiers) for more information on modifiers. _customspawners.spawners.modifiers_
+
+**setmodifier [id] < property >=< expression >** - Set the modifier of a spawner. _customspawners.spawners.modifiers_
+
+**clearmodifiers [id]** - Clear the modifiers on a spawner. _customspawners.spawners.modifiers_
+
+## Commands of /entities
 
 /entities commands apply to spawnable entities. Aliases for the command are **/cse**, and **/csentities**. The base permission for this command is _customspawners.entities_.
 
@@ -222,8 +231,13 @@ One more note: Almost all commands of CustomSpawners can be used from console.
 
 **setvillager [id] < true or false >** - Set whether a zombie will be a zombie villager or not. _customspawners.entities.setvillager_
 
-# Additional Permissions
-***
+**addmodifier [id] < property >=< expression >** - Add a modifier to the entity. See [the modifiers page](https://github.com/thebiologist13/CustomSpawners/wiki/Modifiers) for more information on modifiers. _customspawners.entities.modifiers_
+
+**setmodifier [id] < property >=< expression >** - Set the modifier of an entity. _customspawners.entities.modifiers_
+
+**clearmodifiers [id]** - Clear the modifiers on an entity. _customspawners.entities.modifiers_
+
+## Additional Permissions
 
 _customspawners.*_ - Grants a user or group **ALL** CustomSpawners permissions.
 
