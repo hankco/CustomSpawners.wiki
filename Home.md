@@ -7,3 +7,5 @@ Welcome to the CustomSpawners wiki!
 ## [Commands and Permissions](https://github.com/thebiologist13/CustomSpawners/wiki/Commands-and-Permissions) 
 
 ## [Configuration](https://github.com/thebiologist13/CustomSpawners/wiki/Configuration)
+
+## [Modifiers](https://github.com/thebiologist13/CustomSpawners/wiki/Modifiers)
