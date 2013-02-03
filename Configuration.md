@@ -48,6 +48,8 @@ These values are the limits on properties for those without the override permiss
 
 **deactivateOnBreak** - If set to true, spawners will be automatically deactivated when their block is broken, similar to a normal mob spawner.
 
+**killOnRemove** - If set to true, mobs created by a spawner will be automatically removed when the spawner is removed.
+
 ***
 
 # Properties Under Mobs
