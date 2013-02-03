@@ -50,6 +50,8 @@ These values are the limits on properties for those without the override permiss
 
 **killOnRemove** - If set to true, mobs created by a spawner will be automatically removed when the spawner is removed.
 
+**removeOnBreak** - If set to true, this spawner will be removed from the server when its block is broken.
+
 ***
 
 # Properties Under Mobs
