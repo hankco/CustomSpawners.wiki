@@ -121,6 +121,8 @@ One more note: Almost all commands of CustomSpawners can be used from console.
 
 **setname [id] < name >** - Set the name of an entity to what you specify. _customspawners.entities.setname_
 
+**showname [id] < true or false >** - _Doesn't work in 1.4.7!_ When CustomSpawners is updated for Minecraft 1.5, this will show the entity's name above their head. _customspawners.entities.setname_
+
 **setfireticks [id] < fire ticks >** - Set how long an entity will be on fire for after being spawned. _customspawners.entities.setfireticks_
 
 **seteffect [id] < potion effect type > < level > < duration in ticks >** - Set the potion effect applied to an entity. _customspawners.entities.effects_
