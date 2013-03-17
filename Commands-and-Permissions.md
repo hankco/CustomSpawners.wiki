@@ -239,6 +239,10 @@ One more note: Almost all commands of CustomSpawners can be used from console.
 
 **clearmodifiers [id]** - Clear the modifiers on an entity. _customspawners.entities.modifiers_
 
+**setrider [id] < riding entity >** - Set the SpawnableEntity to be riding this entity. _customspawners.entities.rider_
+
+**setminecartspeed [id] < value >** - Set the max speed of a minecart. Default is 0.4. _customspawners.entities.minecartspeed_
+
 ## Additional Permissions
 
 _customspawners.*_ - Grants a user or group **ALL** CustomSpawners permissions.
