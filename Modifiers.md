@@ -49,6 +49,12 @@ You must set these expressions equal to a property. These properties are listed 
 
 **z** - The z velocity.
 
+**fireTicks** - The amount of ticks the mob is on fire for.
+
+**fuse** - Length of the fuse on a mob in ticks.
+
+**yield** - The explosive yield of a mob.
+
 ***
 
 CustomSpawners also has some variables you can use in expressions, listed below.
