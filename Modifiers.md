@@ -105,6 +105,12 @@ These variables can be used in Entity modifiers.
 
 **@z** - The z velocity of a mob.
 
+**@fire** - The fire ticks.
+
+**@fuse** - The fuse ticks.
+
+**@yield** - The yield of a mob.
+
 **@players** - The amount of players currently connected to the server.
 
 **@nearplayers** - The amount of players within sight range (16 blocks) of an entity.
