@@ -52,6 +52,8 @@ These values are the limits on properties for those without the override permiss
 
 **removeOnBreak** - If set to true, this spawner will be removed from the server when its block is broken.
 
+**ignoreWorldGuard** - When true, CustomSpawners will not use WorldGuard, regardless if the server has it or not.
+
 ***
 
 # Properties Under Mobs
