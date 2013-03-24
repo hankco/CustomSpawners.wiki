@@ -33,7 +33,7 @@ One more note: Almost all commands of CustomSpawners can be used from console.
 
 **setname [id] < name >** - Set the name of a spawner for easier identification. _customspawners.spawners.setname_
 
-**convert [id]** - Convert a CustomSpawners spawner into a vanilla mob spawner. _customspawners.spawners.convert_
+**convert [id] [minecart or fallingblock]** - Convert a CustomSpawners spawner into a vanilla mob spawner. Add "minecart" after the ID to make the spawner into a spawner minecart or "fallingblock" to make a falling block with the spawner data. _customspawners.spawners.convert_
 
 **setactive [id]** - Turn a spawner on. _customspawners.spawners.activation_
 
