@@ -193,9 +193,9 @@ One more note: Almost all commands of CustomSpawners can be used from console.
 
 **setusingdrops [id] < true or false >** - Set whether or not to use custom drops. _customspawners.entities.drops_
 
-**setdrops [id] < item ID:item damage >** - Set the item to drop on death. "hand" or "holding" can also be used to set them to drop the item you are holding when you enter the command. _customspawners.entities.drops_
+**setdrops [id] < item ID >[:item damage][%drop chance] [amount]** - Set the item to drop on death. "hand" or "holding" can also be used to set them to drop the item you are holding when you enter the command. _customspawners.entities.drops_
 
-**adddrop [id] < item ID:item damage >** - Add an item to drop on death. "hand" or "holding" can also be used to set them to drop the item you are holding when you enter the command. _customspawners.entities.drops_
+**adddrop [id] < item ID >[:item damage][%drop chance] [amount]** - Add an item to drop on death. "hand" or "holding" can also be used to set them to drop the item you are holding when you enter the command. _customspawners.entities.drops_
 
 **cleardrops [id]** - Clear the drops. _customspawners.entities.drops_
 
