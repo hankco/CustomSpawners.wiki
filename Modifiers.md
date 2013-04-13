@@ -9,7 +9,7 @@ The following command will make spawner "Foo" have a modifier that changes the m
 
 **/css setmod t:Foo maxmobs=@light+2**
 
-All modifiers use mathematical expressions to evaluate a property and use order of operations. You can also use Java math functions such as abs(), round(), floor(), etc.
+All modifiers use mathematical expressions to evaluate a property and use order of operations. You can also use Java math functions such as abs(), round(), floor(), etc. This is built around the Javaluator library found here [http://javaluator.sourceforge.net/en/home/](http://javaluator.sourceforge.net/en/home/).
 
 You must set these expressions equal to a property. These properties are listed below. Whatever value the expression evaluates to will be what the property is set to.
 
