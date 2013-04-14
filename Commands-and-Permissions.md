@@ -15,9 +15,9 @@ One more note: Almost all commands of CustomSpawners can be used from console.
 
 **reload** - Reloads spawners and entities. _customspawners.reload_
 
-**import** - Loads CustomSpawners data from the world. Adventure maps made with CustomSpawners may have a "cs_data" folder in the world to load this data from. If not, nothing with be loaded. _customspawners.io_
+**import** - Loads CustomSpawners data from the world. Adventure maps made with CustomSpawners may have a "cs_data" folder in the world to load this data from. If not, nothing with be loaded. Use this to load the Spawners into the server after the map maker used an export command. _customspawners.io_
 
-**export** - Exports all the created spawners to the world folder. This is useful if you are creating an adventure map and you want users to be able to load the spawners you made into the world. _customspawners.io_
+**export** - Exports all the created spawners to the world folder. This is useful if you are creating an adventure map and you want users to be able to load the spawners you made into the world. Note that this is CustomSpawners data! If the user tries to load up a world with this data on a single player world or a server without CustomSpawners, nothing will happen. Use the convert commands below to have vanilla mob spawners. _customspawners.io_
 
 ## Commands of /spawners
 
