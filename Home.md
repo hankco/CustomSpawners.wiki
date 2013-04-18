@@ -13,3 +13,5 @@ Welcome to the CustomSpawners wiki!
 ## [Modifiers](https://github.com/thebiologist13/CustomSpawners/wiki/Modifiers)
 
 ## [Economy](https://github.com/thebiologist13/CustomSpawners/wiki/Economy)
+
+## [FAQ](https://github.com/thebiologist13/CustomSpawners/wiki/FAQ)
