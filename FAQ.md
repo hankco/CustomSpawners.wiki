@@ -5,31 +5,50 @@ These are some frequently asked questions about CustomSpawners.
 ## Q: How do I give my mobs armor?
 
 **A:** You can give mobs armor and other equipment using the following commands:
+
 1. "/cse sethand [id] < item ID >[:damage value][%drop chance]" - This will set the item in a mob's hand. For example, to give an entity with ID 0 a birch log in their hand with a drop chance of 50%, you would type "/cse sethand t:0 17:2%50" or "/cse sethand t:0 log:2%50". This is because log (Item ID 17) with damage value 2 is birch log. The "%50" is the percentage of the time the item will drop. It can be decimal values like 0.00001. You also do not need the "t:0" if you have that mob selected. See the select command for more info on selection.
+
 2. "/cse sethelmet [id] < item ID >[:damage value][%drop chance]" - This will set the item that the mob wears on its head. The arguments for item ID, damage value, and drop chance behave exactly the same as sethand.
+
 3. "/cse setchest [id] < item ID >[:damage value][%drop chance]" - This sets the chestpiece a mob is wearing. The arguments for item ID, damage value, and drop chance behave exactly the same as sethand.
+
 4. "/cse setlegs [id] < item ID >[:damage value][%drop chance]" - This sets the pants that a mob is wearing. The arguments for item ID, damage value, and drop chance behave exactly the same as sethand.
+
 5. "/cse setboots [id] < item ID>[:damage value][%drop chance]" - This sets the boots a mob is wearing. The arguments for item ID, damage value, and drop chance behave exactly the same as sethand.
+
 6. "/cse addinventory [id] < item ID>[:damage value][%drop chance]" - Add an unequipped item to the mob's inventory. Items in the mob's unequipped inventory would be equivalent to the 27 slots of inventory you have on your player, except CustomSpawners mobs have unlimited inventories to be set on spawn! Note they do not pick up infinite amounts of items because of this though. By default, these will drop on death along with the armor and hand items. The arguments for item ID, damage value, and drop chance behave exactly the same as sethand.
+
 7. "/cse setinventory [id] < item ID >[:damage value][%drop chance]" - This makes the mob's unequipped inventory **ONLY** this item, no others. The arguments for item ID, damage value, and drop chance behave exactly the same as sethand.
+
 8. "/cse clearinventory [id]" - This empties the mob's inventory. 
 
 ## Q: Alright, cool! But how do I give my mobs ENCHANTED items and items with other metadata?
 
 **A:** Well I'm glad you asked! This is a FAQ after all... XD
-Using items with metadata is very easy in CustomSpawners. All you have to do is hold the item you want to give them in your inventory. Then just run the item related command you want, but replace the normal "< item ID>[:damage value]" with "hand". For instance, to put a enchanted sword you have in your hand to the hand of the mob with ID 0: "/cse sethand t:0 hand". Note that the syntax of replacing the item ID and damage value with "hand" applies to **ALL THE ITEM COMMANDS IN CUSTOMSPAWNERS, whether it is item type, inventory, drops, etc.** Drop chance is only for inventories and drops though.
+
+Using items with metadata is very easy in CustomSpawners. 
+
+All you have to do is hold the item you want to give them in your inventory. Then just run the item related command you want, but replace the normal "< item ID>[:damage value]" with "hand". For instance, to put a enchanted sword you have in your hand to the hand of the mob with ID 0: "/cse sethand t:0 hand". 
+
+Note that the syntax of replacing the item ID and damage value with "hand" applies to **ALL THE ITEM COMMANDS IN CUSTOMSPAWNERS, whether it is item type, inventory, drops, etc.** Drop chance is only for inventories and drops though.
 
 ## Q: Awesome! How do I change the drop items?
 
 **A:** You use the following drop related commands:
+
 1. "/cse usedrops [id] < true or false >" - **START HERE!** This tells CustomSpawners to use the drops you specify here versus the inventory the mob has. If this is false, the mob drops its inventory on death. If there are no drops set, nothing is dropped by the mob.
+
 2. "/cse adddrop [id] < item ID >[:damage value][%drop chance]" - Adds a drop item to the list of items to drop. Syntax is the same as other item commands.
+
 3. "/cse setdrop [id] < item ID >[:damage value][%drop chance]" - Sets the **ONLY** drop item of the mob. Syntax is the same as other item commands.
+
 4. "/cse cleardrops [id]" - Clears the drop list. If the mob is using the drop list instead of inventory drops, then this command is run, the mob will drop nothing.
 
 ## Q: Radical! You know those mobs riding other ones...
 
-**A:** Way ahead of you, all you have to do for that is use the "rider" entity command. This is used like so: "/cse rider [id] < mob rider >". For this command you need to first create a spawnable entity for the mob you want to be the rider (think the skeleton in a spider jockey). Once you have that mob, you can enter its ID number/name for "< mob rider >". Here's an example for an entity named "Foo" to ride entity "Bar": "/cse rider t:Bar Foo".
+**A:** Way ahead of you, all you have to do for that is use the "rider" entity command. 
+
+This is used like so: "/cse rider [id] < mob rider >". For this command you need to first create a spawnable entity for the mob you want to be the rider (think the skeleton in a spider jockey). Once you have that mob, you can enter its ID number/name for "< mob rider >". Here's an example for an entity named "Foo" to ride entity "Bar": "/cse rider t:Bar Foo".
 
 ## Q: Adjective! I saw in your video that you had a water spawner... HOW DO?!?!?!
 
@@ -42,8 +61,11 @@ Using items with metadata is very easy in CustomSpawners. All you have to do is 
 ## Q: I would like to add some potion effects to my mobs please.
 
 **A:** Alright, there are a few commands for this one. 
+
 1. "/cse addeffect [id] < effect > < level > < duration >" - This add a potion effect to a mob. For instance, to add a speed 5 potion effect to the entity with ID 0 for 1 minute, simply run "/cse addeffect t:0 speed 5 1200". Why 1200 you ask though? This is because it is in server ticks, of which there are 20 per second. So, time for math everyone :D! 20 ticks/sec * 60 sec/min = 1200 ticks/min.
+
 2. "/cse seteffect [id] < effect > < level > < duration >" - Sets the **ONLY** potion effect of a mob.
+
 3. "/cse cleareffects [id]" - Clears the potion effects on a mob.
 
 ## Q: Onomatopoeia!
