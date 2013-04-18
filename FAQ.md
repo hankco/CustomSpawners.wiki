@@ -68,4 +68,14 @@ This is used like so: "/cse rider [id] < mob rider >". For this command you need
 
 3. "/cse cleareffects [id]" - Clears the potion effects on a mob.
 
-## Q: Onomatopoeia!
+## Q: Oh! What about spawner minecarts and falling block mob spawners?
+
+**A:** Ah, one of my favorite features. This is basically the same as the normal convert command, with one change.
+
+To make a spawner mine cart, run the command "/css convert [id] minecart" where "[id]" is the ID of the CustomSpawners spawner you want to make into a spawner mine cart. After you run this command, you will see that a new spawnable entity has been created! This is the spawner mine cart entity and it will have the exact same properties as spawner you converted.
+
+To make a falling block spawner, run the command "/cse convert [id] fallingblock". It behaves exactly the same as a mine cart, except it creates a falling block entity instead.
+
+## Q: Alright, but my dungeons are too easy/hard/linear with fixed properties, can they change real time?
+
+**A:** Absolutely! You will have to use the spawner and entity [Modifiers](https://github.com/thebiologist13/CustomSpawners/wiki/Modifiers). They allow you to use variables and equations to change spawn rates, mob HP, etc.
