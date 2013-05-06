@@ -3,7 +3,7 @@ CustomSpawners has many commands, however all commands branch off of **/customsp
 Key for Usage Below:  
 **< >** - Arguments between the less than and greater than signs are required. The default value will be used otherwise.  
 **[ ]** - Arguments in brackets are optional. Usually they are a spawner or entity ID. If it is an ID but you have a object selected, the ID must be prefixed with " **t:** ".  
-**Permissions** are in _italics_. 
+**Permissions** are in _italics_. For any of the spawner or entity permissions, you can append ".[id]" to the end to give a user or group permissions for the spawner with that ID. For instance, to give permission to set the spawn rate of spawner 1: _customspawners.spawners.setrate.1_ Giving the permission without an ID number will apply to all spawners.
 
 One more note: Almost all commands of CustomSpawners can be used from console. 
 
@@ -104,6 +104,12 @@ One more note: Almost all commands of CustomSpawners can be used from console.
 **setmodifier [id] < property >=< expression >** - Set the modifier of a spawner. _customspawners.spawners.modifiers_
 
 **clearmodifiers [id]** - Clear the modifiers on a spawner. _customspawners.spawners.modifiers_
+
+**tracknearby [id] < true or false >** - Changes whether the spawner will only track nearby mobs. This means that if one of the spawned mobs gets farther away than the value for "max player distance", the spawner will untrack it, much like a vanilla mob spawner. _customspawners.spawners.tracknearby_
+
+**spawnonenter [id] < true or false >** - Makes the spawner spawn mobs instantly when a player enters the area defined by "max player distance". After that, it resumes the normal spawn cycling. _customspawners.spawners.spawnonenter_
+
+**capped [id] < true or false >** - When true, this makes it so after the spawner creates the amount of mobs from "max mobs", it will remove itself and no longer spawn. _customspawners.spawners.capped_
 
 ## Commands of /entities
 
