@@ -3,7 +3,9 @@ CustomSpawners has many commands, however all commands branch off of **/customsp
 Key for Usage Below:  
 **< >** - Arguments between the less than and greater than signs are required. The default value will be used otherwise.  
 **[ ]** - Arguments in brackets are optional. Usually they are a spawner or entity ID. If it is an ID but you have a object selected, the ID must be prefixed with " **t:** ".  
-**Permissions** are in _italics_. For any of the spawner or entity permissions, you can append ".[id]" to the end to give a user or group permissions for the spawner with that ID. For instance, to give permission to set the spawn rate of spawner 1: _customspawners.spawners.setrate.1_ Giving the permission without an ID number will apply to all spawners.
+**Permissions** are in _italics_. For any of the spawner or entity permissions, you can append ".[id]" to the end to give a user or group permissions for the spawner with that ID. For instance, to give permission to set the spawn rate of spawner 1: "_customspawners.spawners.setrate.1_" 
+
+Giving the permission without an ID number will apply to all spawners.
 
 One more note: Almost all commands of CustomSpawners can be used from console. 
 
