@@ -29,6 +29,8 @@ The values of these properties dictate what properties a spawner should have whe
 
 **maxMobs** - Default maximum mobs a spawner can have.
 
+**capped** - Default value for spawner capping. Set to true and give users permission for CustomSpawners commands so they can only make spawners with a limit.
+
 ## Spawner Limits
 These values are the limits on properties for those without the override permission.
 
