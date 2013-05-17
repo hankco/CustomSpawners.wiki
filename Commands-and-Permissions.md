@@ -2,9 +2,13 @@ CustomSpawners has many commands, however all commands branch off of **/customsp
 
 Key for Usage Below:  
 **< >** - Arguments between the less than and greater than signs are required. The default value will be used otherwise.  
+
 **[ ]** - Arguments in brackets are optional. Usually they are a spawner or entity ID. If it is an ID but you have a object selected, the ID must be prefixed with " **t:** ".  
+
 **Permissions** are in _italics_. For any of the spawner or entity permissions, you can append ".[id]" to the end to give a user or group permissions for the spawner or entity with that ID. For instance, to give permission to set the spawn rate of spawner 1: "_customspawners.spawners.setrate.1_" 
+
 **[PLUGIN]** - This means that a property only has an effect on CustomSpawners managed spawners and requires CustomSpawners to run. It will not be converted when the "/css convert" command is run.
+
 **[VANILLA]** - This means that a property has an effect on vanilla spawners and will convert over to a vanilla mob spawner block.
 
 Giving the permission without an ID number will apply to all spawners.
