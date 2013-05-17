@@ -91,7 +91,7 @@ One more note: Almost all commands of CustomSpawners can be used from console.
 
 **removeallmobs** - Remove ALL mobs spawned by CustomSpawners. _customspawners.spawners.removeallmobs_
 
-**setspawnarea [id] < true or false >** - Set whether a spawner will use a spawn area versus a spawn radius. Also sets the area's points to those you have selected. Position 1 will be the spawn location of mobs if you convert the spawner. _customspawners.spawners.setspawnarea_
+**[VANILLA]** **setspawnarea [id] < true or false >** - Set whether a spawner will use a spawn area versus a spawn radius. Also sets the area's points to those you have selected. Position 1 will be the spawn location of mobs if you convert the spawner. _customspawners.spawners.setspawnarea_
 
 **pos1** - Set spawn area selection point one to where you are standing. _customspawners.spawners.pos_
 
