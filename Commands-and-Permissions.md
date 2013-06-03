@@ -15,6 +15,18 @@ Giving the permission without an ID number will apply to all spawners, entities,
 
 One more note: Almost all commands of CustomSpawners can be used from console. 
 
+***
+
+## Table of Contents
+
+### [Commands of /customspawners](https://github.com/thebiologist13/CustomSpawners/wiki/Commands-and-Permissions#commands-of-customspawners)
+
+### [Commands of /spawners](https://github.com/thebiologist13/CustomSpawners/wiki/Commands-and-Permissions#commands-of-spawners)
+
+### [Commands of /entities](https://github.com/thebiologist13/CustomSpawners/wiki/Commands-and-Permissions#commands-of-entities)
+
+### [Commands of /groups](https://github.com/thebiologist13/CustomSpawners/wiki/Commands-and-Permissions#commands-of-groups)
+
 ## Commands of /customspawners
 
 /customspawners commands apply to the plugin itself or have help information. Aliases for this command are **/cs**, and **/csplugin**. The base permission for this command is _customspawners.customspawners_.  
