@@ -76,6 +76,8 @@ These properties are related to players.
 
 **selectionId** - The item to use as a wand for selecting spawn areas. The default is 269, a wooden shovel.
 
+**warnLag** - Should players be given a warning message and the command wait for confirmation if there is a potential to cause extreme lag? If a player has the customspawners.spawners.limitoverride permission, this is ignored for them.
+
 **timeout** - This is how many seconds to wait for a command to be re-entered if CustomSpawners warned the player about possible lag from executing a command.
 
 ***
