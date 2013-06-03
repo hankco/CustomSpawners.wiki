@@ -23,9 +23,11 @@ One more note: Almost all commands of CustomSpawners can be used from console.
 
 ### [Commands of /spawners](https://github.com/thebiologist13/CustomSpawners/wiki/Commands-and-Permissions#commands-of-spawners-1)
 
-### [Commands of /entities](https://github.com/thebiologist13/CustomSpawners/wiki/Commands-and-Permissions#commands-of-entities-2)
+### [Commands of /entities](https://github.com/thebiologist13/CustomSpawners/wiki/Commands-and-Permissions#commands-of-entities-1)
 
-### [Commands of /groups](https://github.com/thebiologist13/CustomSpawners/wiki/Commands-and-Permissions#commands-of-groups-3)
+### [Commands of /groups](https://github.com/thebiologist13/CustomSpawners/wiki/Commands-and-Permissions#commands-of-groups-1)
+
+### [Additional Permissions](https://github.com/thebiologist13/CustomSpawners/wiki/Commands-and-Permissions#additional-permissions-1)
 
 ***
 
