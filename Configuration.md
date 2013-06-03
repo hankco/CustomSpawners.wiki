@@ -56,6 +56,8 @@ These values are the limits on properties for those without the override permiss
 
 **ignoreWorldGuard** - When true, CustomSpawners will not use WorldGuard, regardless if the server has it or not.
 
+**ignoreHeroes** - When true, CustomSpawners will not use Heroes, regardless if the server has it or not.
+
 ***
 
 # Properties Under Mobs
@@ -65,7 +67,7 @@ These properties are related to mobs themselves.
 
 ***
 
-# Properties Under Spawners
+# Properties Under Players
 These properties are related to players.
 
 **maxDistance** - Maximum distance a player can be from a block to make it a spawner. 
@@ -73,6 +75,8 @@ These properties are related to players.
 **maxNear** - Maximum distance a player can be from a spawner to be listed when "/css listnear" is entered as a command.
 
 **selectionId** - The item to use as a wand for selecting spawn areas. The default is 269, a wooden shovel.
+
+**timeout** - This is how many seconds to wait for a command to be re-entered if CustomSpawners warned the player about possible lag from executing a command.
 
 ***
 
