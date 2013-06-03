@@ -1,9 +1,9 @@
-CustomSpawners has many commands, however all commands branch off of **/customspawners**, **/spawners**, and **/entities**. All commands have many aliases too, so if you are unsure what the exact syntax might be, try just typing in what you think the command is :)
+CustomSpawners has many commands, however all commands branch off of **/customspawners**, **/spawners**, **/entities**, and **/groups**. All commands have many aliases too, so if you are unsure what the exact syntax might be, try just typing in what you think the command is :)
 
 Key for Usage Below:  
 **< >** - Arguments between the less than and greater than signs are required. The default value will be used otherwise.  
 
-**[ ]** - Arguments in brackets are optional. Usually they are a spawner or entity ID. If it is an ID but you have a object selected, the ID must be prefixed with " **t:** ".  
+**[ ]** - Arguments in brackets are optional. Usually they are a spawner or entity ID. If it is an ID but you already have a object selected, the ID must be prefixed with " **t:** ". If you want to apply a command to a whole group, prefix the group name or ID with " **g:** ". See the [groups](https://github.com/thebiologist13/CustomSpawners/wiki/Groups) page for more info on group syntax.
 
 **Permissions** are in _italics_. For any of the spawner or entity permissions, you can append ".[id]" to the end to give a user or group permissions for the spawner or entity with that ID. For instance, to give permission to set the spawn rate of spawner 1: "_customspawners.spawners.setrate.1_" 
 
@@ -11,7 +11,7 @@ Key for Usage Below:
 
 **[VANILLA]** - This means that a property has an effect on vanilla spawners and will convert over to a vanilla mob spawner block.
 
-Giving the permission without an ID number will apply to all spawners.
+Giving the permission without an ID number will apply to all spawners, entities, or groups.
 
 One more note: Almost all commands of CustomSpawners can be used from console. 
 
@@ -29,17 +29,17 @@ One more note: Almost all commands of CustomSpawners can be used from console.
 
 ## Commands of /spawners
 
-/spawners commands apply to spawners . Aliases for the command are **/css**, and **/csspawners**. The base permission for this command is _customspawners.spawners_.
+/spawners commands apply to spawners. Aliases for the command are **/css**, and **/csspawners**. The base permission for this command is _customspawners.spawners_.
 
 **create < id of entity >** - Create a new spawner out of the block you are looking at. _customspawners.spawners.create_
 
-**select < id of spawner >** - Select a spawner for easier modification. _customspawners.spawners.select_
+**select < id of spawner >** - Select a spawner for easier modification. You can also put to underscores in place of a space if the spawner has spaces in its name. For example, selecting spawner "Spawner 1" would be "/css select Spawner\_\_1". _customspawners.spawners.select_
 
 **remove [id]** - Remove a spawner from the server. _customspawners.spawners.remove_
 
 **info [id]** - See the info on a spawner. _customspawners.spawners.info_
 
-**setname [id] < name >** - Set the name of a spawner for easier identification. _customspawners.spawners.setname_
+**setname [id] < name >** - Set the name of a spawner for easier identification. You can also add spaces by putting two underscores where you want the space to be, like "Spawner\_\_1" _customspawners.spawners.setname_
 
 **convert [id] [minecart or fallingblock]** - Convert a CustomSpawners spawner into a vanilla mob spawner. Add "minecart" after the ID to make the spawner into a spawner minecart or "fallingblock" to make a falling block with the spawner data. _customspawners.spawners.convert_
 
@@ -119,13 +119,15 @@ One more note: Almost all commands of CustomSpawners can be used from console.
 
 **[PLUGIN]** **capped [id] < true or false >** - When true, this makes it so after the spawner creates the amount of mobs from "max mobs", it will remove itself and no longer spawn. _customspawners.spawners.capped_
 
+**tpto [id]** - When this is run, CustomSpawners teleports you to that spawner. _customspawners.spawners.teleport_
+
 ## Commands of /entities
 
 /entities commands apply to spawnable entities. Aliases for the command are **/cse**, and **/csentities**. The base permission for this command is _customspawners.entities_.
 
 **create < entity type >** - Create a new spawnable entity of the type you specify such as "pig" or "spiderjockey". _customspawners.entities.create_
 
-**select < id of entity >** - Select an entity for easier modification. _customspawners.entities.select_
+**select < id of entity >** - Select an entity for easier modification. You can also put to underscores in place of a space if the entity has spaces in its name. For example, selecting entity "Entity 1" would be "/css select Entity\_\_1"._customspawners.entities.select_
 
 **remove [id]** - Remove an entity from the server. _customspawners.entities.remove_
 
@@ -133,7 +135,7 @@ One more note: Almost all commands of CustomSpawners can be used from console.
 
 **listall** - List all the created entities on the server. _customspawners.entities.listall_
 
-**[VANILLA]** **setname [id] < name >** - Set the name of an entity to what you specify. _customspawners.entities.setname_
+**[VANILLA]** **setname [id] < name >** - Set the name of an entity to what you specify. You can also add spaces by putting two underscores where you want the space to be, like "Entity\_\_1" _customspawners.entities.setname_
 
 **[VANILLA]** **showname [id] < true or false >** - _Doesn't work in 1.4.7!_ When CustomSpawners is updated for Minecraft 1.5, this will show the entity's name above their head. _customspawners.entities.setname_
 
@@ -256,6 +258,32 @@ One more note: Almost all commands of CustomSpawners can be used from console.
 **[VANILLA]** **setrider [id] < riding entity >** - Set the SpawnableEntity to be riding this entity. _customspawners.entities.rider_
 
 **[VANILLA]** **setminecartspeed [id] < value >** - Set the max speed of a minecart. Default is 0.4. _customspawners.entities.minecartspeed_
+
+**spawn [id] [quantitiy]** - Spawn SpawnableEntities wherever you are looking. Very similar to "spawnmob" commands in other plugins. _customspawners.entities.spawn_
+
+## Commands of /groups
+
+/groups commands apply to groups. Aliases for the command are **/csg**, and **/csgroups**. Groups have **NO SELECTION**. More information on groups in on [the groups page](https://github.com/thebiologist13/CustomSpawners/wiki/Groups). The base permission for this command is _customspawners.groups_.
+
+**create < type >** - Create a new group. You also must specify what type of objects will be in the group for < type >. For example, "/csg create spawner" will create a new group for spawners or other spawner groups. _customspawners.groups.create_
+
+**remove < type >-< id >** - Remove a group from the server. **Note that all groups commands require the ID or name of the group, as there is no selection.** You also must prefix the group ID with the type of group and a dash. i.e. "s-" for spawner groups or "e-" for entity groups. _customspawners.groups.remove_
+
+**clear < type >-< id >** - Clear a group of all items. _customspawners.groups.clear_
+
+**addobj < type >-< id > < type of object > < object >** - Add an object to a group. You must specify the type of object you are adding as either "spawner", "entity", or "group". For example, to add spawner "Spawner1" to group "Group1", you would run "/csg addobj s-Group1 spawner Spawner1" _customspawners.groups.addobject_
+
+**remobj < type >-< id > < type of object > < object >** - Remove an object from a group. Follows same syntax as "addobj". _customspawners.groups.removeobject_
+
+**find < type of object > < object >** - Finds which groups an object is in and lists them for you. _customspawners.groups.find_
+
+**type < type >-< id > < new type >** - Sets what type of objects this group should have (spawner or entity). Also will clear the group. _customspawners.groups.type_
+
+**list** - Lists all the groups on the server. _customspawners.groups.list_
+
+**name < type >-< id > < name >** - Give a group a name. This functions the same as naming commands for /spawners and /entities. _customspawners.groups.name_
+
+**info < type >-< id >** - Lists info on a group. _customspawners.groups.info_
 
 ## Additional Permissions
 
