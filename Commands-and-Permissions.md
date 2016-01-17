@@ -3,7 +3,7 @@ CustomSpawners has many commands, however all commands branch off of **/customsp
 Key for Usage Below:  
 **< >** - Arguments between the less than and greater than signs are required. The default value will be used otherwise.  
 
-**[ ]** - Arguments in brackets are optional. Usually they are a spawner or entity ID. If it is an ID but you already have a object selected, the ID must be prefixed with " **t:** ". If you want to apply a command to a whole group, prefix the group name or ID with " **g:** ". See the [groups](https://github.com/thebiologist13/CustomSpawners/wiki/Groups) page for more info on group syntax.
+**[ ]** - Arguments in brackets are optional. Usually they are a spawner or entity ID. If it is an ID but you already have a object selected, the ID must be prefixed with " **t:** ". If you want to apply a command to a whole group, prefix the group name or ID with " **g:** ". See the [groups](https://github.com/hankco/CustomSpawners/wiki/Groups) page for more info on group syntax.
 
 **Permissions** are in _italics_. For any of the spawner or entity permissions, you can append ".[id]" to the end to give a user or group permissions for the spawner or entity with that ID. For instance, to give permission to set the spawn rate of spawner 1: "_customspawners.spawners.setrate.1_" 
 
@@ -19,15 +19,15 @@ One more note: Almost all commands of CustomSpawners can be used from console.
 
 ## Table of Contents
 
-### [Commands of /customspawners](https://github.com/thebiologist13/CustomSpawners/wiki/Commands-and-Permissions#commands-of-customspawners)
+### [Commands of /customspawners](https://github.com/hankco/CustomSpawners/wiki/Commands-and-Permissions#commands-of-customspawners)
 
-### [Commands of /spawners](https://github.com/thebiologist13/CustomSpawners/wiki/Commands-and-Permissions#commands-of-spawners-1)
+### [Commands of /spawners](https://github.com/hankco/CustomSpawners/wiki/Commands-and-Permissions#commands-of-spawners-1)
 
-### [Commands of /entities](https://github.com/thebiologist13/CustomSpawners/wiki/Commands-and-Permissions#commands-of-entities-1)
+### [Commands of /entities](https://github.com/hankco/CustomSpawners/wiki/Commands-and-Permissions#commands-of-entities-1)
 
-### [Commands of /groups](https://github.com/thebiologist13/CustomSpawners/wiki/Commands-and-Permissions#commands-of-groups-1)
+### [Commands of /groups](https://github.com/hankco/CustomSpawners/wiki/Commands-and-Permissions#commands-of-groups-1)
 
-### [Additional Permissions](https://github.com/thebiologist13/CustomSpawners/wiki/Commands-and-Permissions#additional-permissions-1)
+### [Additional Permissions](https://github.com/hankco/CustomSpawners/wiki/Commands-and-Permissions#additional-permissions-1)
 
 ***
 
@@ -123,7 +123,7 @@ One more note: Almost all commands of CustomSpawners can be used from console.
 
 **[PLUGIN]** **clearspawntimes [id]** - Clears the spawn times. _customspawners.spawners.spawntime_
 
-**[PLUGIN]** **addmodifier [id] < property >=< expression >** - Add a modifier to the spawner. See [the modifiers page](https://github.com/thebiologist13/CustomSpawners/wiki/Modifiers) for more information on modifiers. _customspawners.spawners.modifiers_
+**[PLUGIN]** **addmodifier [id] < property >=< expression >** - Add a modifier to the spawner. See [the modifiers page](https://github.com/hankco/CustomSpawners/wiki/Modifiers) for more information on modifiers. _customspawners.spawners.modifiers_
 
 **[PLUGIN]** **setmodifier [id] < property >=< expression >** - Set the modifier of a spawner. _customspawners.spawners.modifiers_
 
@@ -265,7 +265,7 @@ One more note: Almost all commands of CustomSpawners can be used from console.
 
 **[VANILLA]** **setvillager [id] < true or false >** - Set whether a zombie will be a zombie villager or not. _customspawners.entities.setvillager_
 
-**[PLUGIN]** **addmodifier [id] < property >=< expression >** - Add a modifier to the entity. See [the modifiers page](https://github.com/thebiologist13/CustomSpawners/wiki/Modifiers) for more information on modifiers. _customspawners.entities.modifiers_
+**[PLUGIN]** **addmodifier [id] < property >=< expression >** - Add a modifier to the entity. See [the modifiers page](https://github.com/hankco/CustomSpawners/wiki/Modifiers) for more information on modifiers. _customspawners.entities.modifiers_
 
 **[PLUGIN]** **setmodifier [id] < property >=< expression >** - Set the modifier of an entity. _customspawners.entities.modifiers_
 
@@ -279,7 +279,7 @@ One more note: Almost all commands of CustomSpawners can be used from console.
 
 ## Commands of /groups
 
-/groups commands apply to groups. Aliases for the command are **/csg**, and **/csgroups**. Groups have **NO SELECTION**. More information on groups in on [the groups page](https://github.com/thebiologist13/CustomSpawners/wiki/Groups). The base permission for this command is _customspawners.groups_.
+/groups commands apply to groups. Aliases for the command are **/csg**, and **/csgroups**. Groups have **NO SELECTION**. More information on groups in on [the groups page](https://github.com/hankco/CustomSpawners/wiki/Groups). The base permission for this command is _customspawners.groups_.
 
 **create < type >** - Create a new group. You also must specify what type of objects will be in the group for < type >. For example, "/csg create spawner" will create a new group for spawners or other spawner groups. _customspawners.groups.create_
 
