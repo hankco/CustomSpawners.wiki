@@ -4,14 +4,14 @@ Welcome to the CustomSpawners wiki!
 
 # Contents
 ***
-## [Getting Started](https://github.com/thebiologist13/CustomSpawners/wiki/Getting-Started)
+## [Getting Started](https://github.com/hankco/CustomSpawners/wiki/Getting-Started)
 
-## [Commands and Permissions](https://github.com/thebiologist13/CustomSpawners/wiki/Commands-and-Permissions) 
+## [Commands and Permissions](https://github.com/hankco/CustomSpawners/wiki/Commands-and-Permissions) 
 
-## [Configuration](https://github.com/thebiologist13/CustomSpawners/wiki/Configuration)
+## [Configuration](https://github.com/hankco/CustomSpawners/wiki/Configuration)
 
-## [Modifiers](https://github.com/thebiologist13/CustomSpawners/wiki/Modifiers)
+## [Modifiers](https://github.com/hankco/CustomSpawners/wiki/Modifiers)
 
-## [Economy](https://github.com/thebiologist13/CustomSpawners/wiki/Economy)
+## [Economy](https://github.com/hankco/CustomSpawners/wiki/Economy)
 
-## [FAQ](https://github.com/thebiologist13/CustomSpawners/wiki/FAQ)
+## [FAQ](https://github.com/hankco/CustomSpawners/wiki/FAQ)
