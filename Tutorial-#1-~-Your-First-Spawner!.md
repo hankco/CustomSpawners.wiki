@@ -31,7 +31,7 @@ This tutorial will guide you through making your first CustomSpawners spawner!
 
   2f. Finally, we can make the Spawner active! If the Spawner is inactive, it will not spawn mobs in any circumstances. To set it active, use "/css on". After about 6 seconds, you should see 2 pigs spawn within 8 blocks of the Spawner!
 
-  _For more information on Spawners, see the spawners section of [Commands and Permissions](https://github.com/thebiologist13/CustomSpawners/wiki/Commands-and-Permissions/)_.
+  _For more information on Spawners, see the spawners section of [Commands and Permissions](https://github.com/hankco/CustomSpawners/wiki/Commands-and-Permissions/)_.
 
 ***
 
