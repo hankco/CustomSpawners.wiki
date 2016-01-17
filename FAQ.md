@@ -78,7 +78,7 @@ To make a falling block spawner, run the command "/cse convert [id] fallingblock
 
 ## Q: Alright, but my dungeons are too easy/hard/linear with fixed properties, can they change real time?
 
-**A:** Absolutely! You will have to use the spawner and entity [Modifiers](https://github.com/thebiologist13/CustomSpawners/wiki/Modifiers). They allow you to use variables and equations to change spawn rates, mob HP, etc.
+**A:** Absolutely! You will have to use the spawner and entity [Modifiers](https://github.com/hankco/CustomSpawners/wiki/Modifiers). They allow you to use variables and equations to change spawn rates, mob HP, etc.
 
 ## Oh! Oh! Oh! How do I add spaces in my entity/spawner/group names?
 
