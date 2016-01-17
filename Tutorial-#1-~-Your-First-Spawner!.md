@@ -13,7 +13,7 @@ This tutorial will guide you through making your first CustomSpawners spawner!
 
   1d. Lastly, we should take a look at all the properties the new entity has. For this, type in "/cse info". You should get a massive list of properties, but don't get overwhelmed! Most of them can stay default. We just want a normal pig entity, so we don't need to change anything.
 
-  _For more information on SpawnableEntities, see the entities section of [Commands and Permissions](https://github.com/thebiologist13/CustomSpawners/wiki/Commands-and-Permissions/)_.
+  _For more information on SpawnableEntities, see the entities section of [Commands and Permissions](https://github.com/hankco/CustomSpawners/wiki/Commands-and-Permissions/)_.
 
 2. Now that we have a SpawnableEntity to use, we can create a **Spawner**! A CustomSpawners' Spawner is a virtual mob spawner managed by the plugin.
 
